@@ -19,3 +19,6 @@
 
   1.0.7
   fix: correct template for the codelist generator
+
+  1.0.8
+  fix: rebuild to use improved @oslo-flanders/codelist-generator package
